@@ -1,5 +1,4 @@
 # Two-Space Adaptive Cache Replacement Research
-# Two-Space Adaptive Cache Replacement Research
 
 ## 1. Project Overview
 ### In-Depth Research Objectives
